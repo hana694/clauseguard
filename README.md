@@ -2,6 +2,10 @@
 
 Finds potentially unfair clauses in English Terms of Service with a fine-tuned Legal-BERT model.
 
+Live app: https://clauseguarddd.streamlit.app
+
+![The app](docs/app.png)
+
 ## Contents
 
 | Path | What it is |
