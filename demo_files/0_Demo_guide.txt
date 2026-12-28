@@ -1,0 +1,38 @@
+CLAUSEGUARD DEMO GUIDE
+All four contracts are fictional. The results below come from the model used in the live app.
+
+HOW TO TEST
+1. Open the app and wait for it to load.
+2. Upload one of the contracts, or paste its text.
+3. Click "Analyse".
+
+FILE 1: StreamBox, many unfair clauses
+Expected: 8 of 15 sentences flagged, one for each of the 8 types.
+Show: the explanations and the filter.
+Missed: "The service is provided "as is", and StreamBox is not responsible for any loss of data."
+Its score is 47%, and the threshold for limitation of liability is 55%.
+
+FILE 2: GreenNotes, mostly fair
+Expected: 0 of 13 sentences flagged.
+Show: the model does not simply flag everything. It ignores "You can cancel your plan at any time",
+because there the user has the right, not the company.
+
+FILE 3: RideNow, mixed contract
+Expected: 4 of 14 sentences flagged (change, termination, liability, choice of law).
+Missed: "Your use of the application constitutes your acceptance of these terms."
+Its score is 75%, and the threshold for contract by using is 80%.
+Show: open Compare and choose StreamBox and RideNow.
+
+FILE 4: PhotoShare, difficult cases
+Expected: 1 of 9 sentences flagged, and that one is WRONG.
+False alarm: "We are fully liable for any damage that we cause to you." This is good for the user,
+but the model reacts to the words "liable" and "damage".
+Missed: informal wording, such as "If something breaks, that is your problem and not ours."
+Correct: "We will never close your account without giving you thirty days of notice" is not flagged.
+Show: click the thumbs-down on the false alarm to save feedback in the database.
+
+SUGGESTED ORDER (about 4 minutes)
+File 1, then File 2, then File 3 with Compare, then File 4 to explain the limits.
+
+IF SOMEONE ASKS WHY IT MAKES MISTAKES
+It learned from 50 formal contracts, so it knows formal legal wording best. It also reads one sentence at a time.

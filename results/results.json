@@ -1,0 +1,1381 @@
+{
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "counts": {
+  "train": {
+   "Limitation of liability": 191,
+   "Unilateral termination": 139,
+   "Unilateral change": 122,
+   "Content removal": 73,
+   "Contract by using": 76,
+   "Choice of law": 39,
+   "Jurisdiction": 34,
+   "Arbitration": 28,
+   "(any unfair label)": 630,
+   "(all sentences)": 5532
+  },
+  "validation": {
+   "Limitation of liability": 67,
+   "Unilateral termination": 59,
+   "Unilateral change": 28,
+   "Content removal": 32,
+   "Contract by using": 18,
+   "Choice of law": 18,
+   "Jurisdiction": 18,
+   "Arbitration": 9,
+   "(any unfair label)": 230,
+   "(all sentences)": 2275
+  },
+  "test": {
+   "Limitation of liability": 38,
+   "Unilateral termination": 38,
+   "Unilateral change": 38,
+   "Content removal": 13,
+   "Contract by using": 23,
+   "Choice of law": 13,
+   "Jurisdiction": 16,
+   "Arbitration": 7,
+   "(any unfair label)": 172,
+   "(all sentences)": 1607
+  }
+ },
+ "lengths": {
+  "median": 31.0,
+  "p95": 86.0,
+  "max": 478,
+  "truncated": 0.012834417932031815
+ },
+ "leakage": {
+  "exact": 43,
+  "near_or_exact": 101,
+  "test": 1607,
+  "unfair_overlap": 8,
+  "unfair_total": 172
+ },
+ "runs": [
+  {
+   "system": "TF-IDF + SVM",
+   "seed": 0,
+   "val_macro_f1": 0.7308059056673067,
+   "macro_f1": 0.7510506465517242,
+   "micro_f1": 0.7282608695652174,
+   "binary_f1": 0.8023952095808383,
+   "macro_ap": 0.8147050129336961,
+   "lexglue_macro": 0.7761653895274585,
+   "lexglue_micro": 0.9488916256157636,
+   "macro_f1_at_0.5": 0.7556903808196912,
+   "macro_f1_unseen": 0.7450593761077633,
+   "C": 3
+  },
+  {
+   "system": "Frozen Legal-BERT",
+   "seed": 0,
+   "val_macro_f1": 0.705814751085954,
+   "macro_f1": 0.6975582616109501,
+   "micro_f1": 0.6666666666666666,
+   "binary_f1": 0.7463556851311953,
+   "macro_ap": 0.8048342162786539,
+   "lexglue_macro": 0.7277958958427301,
+   "lexglue_micro": 0.9339477726574501,
+   "macro_f1_at_0.5": 0.6922040221633463,
+   "macro_f1_unseen": 0.6937282497747537,
+   "C": 10
+  },
+  {
+   "system": "Legal-BERT base (full)",
+   "seed": 1,
+   "val_macro_f1": 0.7865868689194764,
+   "macro_f1": 0.7901236505888996,
+   "micro_f1": 0.7749287749287749,
+   "binary_f1": 0.8307692307692308,
+   "macro_ap": 0.8432933502389574,
+   "lexglue_macro": 0.8113279417103437,
+   "lexglue_micro": 0.9586419753086419,
+   "macro_f1_at_0.5": 0.7860821210204512,
+   "macro_f1_unseen": 0.7887301661964927,
+   "seconds": 327.3,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 6,
+   "best_epoch": 5
+  },
+  {
+   "system": "Legal-BERT base (full)",
+   "seed": 2,
+   "val_macro_f1": 0.788369290475005,
+   "macro_f1": 0.7829374105974527,
+   "micro_f1": 0.7679083094555874,
+   "binary_f1": 0.8209876543209876,
+   "macro_ap": 0.8552432074071794,
+   "lexglue_macro": 0.8048255645141524,
+   "lexglue_micro": 0.9570855202222909,
+   "macro_f1_at_0.5": 0.8080179674334254,
+   "macro_f1_unseen": 0.7819775895019523,
+   "seconds": 327.4,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 6,
+   "best_epoch": 6
+  },
+  {
+   "system": "Legal-BERT base (full)",
+   "seed": 3,
+   "val_macro_f1": 0.7899012191732618,
+   "macro_f1": 0.8020955110968038,
+   "micro_f1": 0.7855153203342619,
+   "binary_f1": 0.8288288288288288,
+   "macro_ap": 0.8776164042224806,
+   "lexglue_macro": 0.8218865879809917,
+   "lexglue_micro": 0.9586419753086419,
+   "macro_f1_at_0.5": 0.8102376206382677,
+   "macro_f1_unseen": 0.8021665687426557,
+   "seconds": 327.3,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 6,
+   "best_epoch": 5
+  },
+  {
+   "system": "Legal-BERT base (weighted)",
+   "seed": 1,
+   "val_macro_f1": 0.7609575431421007,
+   "macro_f1": 0.8008991044326359,
+   "micro_f1": 0.7760416666666666,
+   "binary_f1": 0.8654970760233918,
+   "macro_ap": 0.8585253302628452,
+   "lexglue_macro": 0.8212417913743517,
+   "lexglue_micro": 0.9594594594594594,
+   "macro_f1_at_0.5": 0.7704726726327604,
+   "macro_f1_unseen": 0.795938846288478,
+   "seconds": 326.6,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 6,
+   "best_epoch": 6
+  },
+  {
+   "system": "Legal-BERT base (weighted)",
+   "seed": 2,
+   "val_macro_f1": 0.8018937521148148,
+   "macro_f1": 0.7981370795155573,
+   "micro_f1": 0.7888888888888889,
+   "binary_f1": 0.8338368580060423,
+   "macro_ap": 0.8229177084274069,
+   "lexglue_macro": 0.818446587349089,
+   "lexglue_micro": 0.9596053037311132,
+   "macro_f1_at_0.5": 0.76625293671738,
+   "macro_f1_unseen": 0.7948840303254565,
+   "seconds": 271.6,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 5,
+   "best_epoch": 3
+  },
+  {
+   "system": "Legal-BERT base (weighted)",
+   "seed": 3,
+   "val_macro_f1": 0.7619487761148602,
+   "macro_f1": 0.7620958702058203,
+   "micro_f1": 0.7298050139275766,
+   "binary_f1": 0.8235294117647058,
+   "macro_ap": 0.8097079132245121,
+   "lexglue_macro": 0.7863389556139825,
+   "lexglue_micro": 0.9526153846153846,
+   "macro_f1_at_0.5": 0.7202198117795368,
+   "macro_f1_unseen": 0.7602658679045835,
+   "seconds": 217.2,
+   "trainable": 109488392,
+   "total": 109488392,
+   "epochs_run": 4,
+   "best_epoch": 2
+  },
+  {
+   "system": "Legal-BERT base (LoRA)",
+   "seed": 1,
+   "val_macro_f1": 0.7302350427350428,
+   "macro_f1": 0.736040525314897,
+   "micro_f1": 0.7258485639686684,
+   "binary_f1": 0.8253012048192772,
+   "macro_ap": 0.7743678089450914,
+   "lexglue_macro": 0.7631332543627214,
+   "lexglue_micro": 0.9500765696784074,
+   "macro_f1_at_0.5": 0.7210878429486817,
+   "macro_f1_unseen": 0.7322709892958841,
+   "seconds": 228.8,
+   "trainable": 595976,
+   "total": 110084368,
+   "epochs_run": 6,
+   "best_epoch": 5
+  },
+  {
+   "system": "Legal-BERT base (LoRA)",
+   "seed": 2,
+   "val_macro_f1": 0.7032383961899137,
+   "macro_f1": 0.6895943461350438,
+   "micro_f1": 0.6839378238341969,
+   "binary_f1": 0.8136645962732919,
+   "macro_ap": 0.7624378460471051,
+   "lexglue_macro": 0.7217786534570606,
+   "lexglue_micro": 0.9444783404514948,
+   "macro_f1_at_0.5": 0.5997991884500836,
+   "macro_f1_unseen": 0.6845293380663608,
+   "seconds": 228.7,
+   "trainable": 595976,
+   "total": 110084368,
+   "epochs_run": 6,
+   "best_epoch": 6
+  },
+  {
+   "system": "Legal-BERT base (LoRA)",
+   "seed": 3,
+   "val_macro_f1": 0.7341609575556657,
+   "macro_f1": 0.7163886290816165,
+   "micro_f1": 0.7189873417721518,
+   "binary_f1": 0.8486646884272997,
+   "macro_ap": 0.7928698697432681,
+   "lexglue_macro": 0.7459313593226928,
+   "lexglue_micro": 0.9504889975550123,
+   "macro_f1_at_0.5": 0.6938559833738678,
+   "macro_f1_unseen": 0.7101908324163221,
+   "seconds": 227.9,
+   "trainable": 595976,
+   "total": 110084368,
+   "epochs_run": 6,
+   "best_epoch": 6
+  },
+  {
+   "system": "Legal-BERT small (full)",
+   "seed": 1,
+   "val_macro_f1": 0.7777670255563418,
+   "macro_f1": 0.7899916156751285,
+   "micro_f1": 0.7679558011049724,
+   "binary_f1": 0.8117647058823529,
+   "macro_ap": 0.8550909423493795,
+   "lexglue_macro": 0.8108515900256149,
+   "lexglue_micro": 0.9542645241038319,
+   "macro_f1_at_0.5": 0.7804485990036467,
+   "macro_f1_unseen": 0.7848307101245333,
+   "seconds": 114.6,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 6,
+   "best_epoch": 5
+  },
+  {
+   "system": "Legal-BERT small (full)",
+   "seed": 2,
+   "val_macro_f1": 0.795931419747145,
+   "macro_f1": 0.7580719989269853,
+   "micro_f1": 0.7441860465116279,
+   "binary_f1": 0.8220858895705522,
+   "macro_ap": 0.8416328184139364,
+   "lexglue_macro": 0.7827214321025342,
+   "lexglue_micro": 0.9548267326732673,
+   "macro_f1_at_0.5": 0.7741199419981151,
+   "macro_f1_unseen": 0.7587082972339391,
+   "seconds": 113.9,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 6,
+   "best_epoch": 5
+  },
+  {
+   "system": "Legal-BERT small (full)",
+   "seed": 3,
+   "val_macro_f1": 0.7826061256173422,
+   "macro_f1": 0.8090209088821758,
+   "micro_f1": 0.776536312849162,
+   "binary_f1": 0.8224852071005917,
+   "macro_ap": 0.8670966251597724,
+   "lexglue_macro": 0.8279227735883596,
+   "lexglue_micro": 0.9567099567099567,
+   "macro_f1_at_0.5": 0.7838871546711728,
+   "macro_f1_unseen": 0.811652937020584,
+   "seconds": 113.5,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 6,
+   "best_epoch": 6
+  },
+  {
+   "system": "Legal-BERT small (weighted)",
+   "seed": 1,
+   "val_macro_f1": 0.7775971236195628,
+   "macro_f1": 0.782932241514269,
+   "micro_f1": 0.7658402203856749,
+   "binary_f1": 0.8235294117647058,
+   "macro_ap": 0.8464908652086508,
+   "lexglue_macro": 0.8047312339324237,
+   "lexglue_micro": 0.955205437133148,
+   "macro_f1_at_0.5": 0.714955940408089,
+   "macro_f1_unseen": 0.7830638316288221,
+   "seconds": 114.5,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 6,
+   "best_epoch": 4
+  },
+  {
+   "system": "Legal-BERT small (weighted)",
+   "seed": 2,
+   "val_macro_f1": 0.7683181075701522,
+   "macro_f1": 0.7308755190992033,
+   "micro_f1": 0.7169811320754716,
+   "binary_f1": 0.7953216374269005,
+   "macro_ap": 0.7841602376071526,
+   "lexglue_macro": 0.7580700993045224,
+   "lexglue_micro": 0.9460376194881283,
+   "macro_f1_at_0.5": 0.6942528785933793,
+   "macro_f1_unseen": 0.730037010019393,
+   "seconds": 76.0,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 4,
+   "best_epoch": 2
+  },
+  {
+   "system": "Legal-BERT small (weighted)",
+   "seed": 3,
+   "val_macro_f1": 0.7721082820413178,
+   "macro_f1": 0.8075166725166725,
+   "micro_f1": 0.773109243697479,
+   "binary_f1": 0.8242424242424242,
+   "macro_ap": 0.8479999550905242,
+   "lexglue_macro": 0.8266691581254687,
+   "lexglue_micro": 0.9571120024683739,
+   "macro_f1_at_0.5": 0.68702237977652,
+   "macro_f1_unseen": 0.810164641442221,
+   "seconds": 76.3,
+   "trainable": 35072520,
+   "total": 35072520,
+   "epochs_run": 4,
+   "best_epoch": 2
+  }
+ ],
+ "history": {
+  "Legal-BERT base (full)|1": [
+   {
+    "epoch": 1,
+    "train_loss": 0.19517366369012634,
+    "val_macro_f1": 0.07731562774363476
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.055110448909481996,
+    "val_macro_f1": 0.6295307784741238
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.03195550558399517,
+    "val_macro_f1": 0.7339499153339951
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.02108732592637484,
+    "val_macro_f1": 0.7735861236228394
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.0150861026425819,
+    "val_macro_f1": 0.7865868689194764
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.012036040380887816,
+    "val_macro_f1": 0.7814518814518814
+   }
+  ],
+  "Legal-BERT base (full)|2": [
+   {
+    "epoch": 1,
+    "train_loss": 0.19150311780307508,
+    "val_macro_f1": 0.33498706606921513
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.045453343666939205,
+    "val_macro_f1": 0.6619563157600146
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.02708554986697444,
+    "val_macro_f1": 0.7718961881952986
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.017044959937066183,
+    "val_macro_f1": 0.7623072308100582
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.01199384655896305,
+    "val_macro_f1": 0.7869981497322065
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.009409430456304697,
+    "val_macro_f1": 0.788369290475005
+   }
+  ],
+  "Legal-BERT base (full)|3": [
+   {
+    "epoch": 1,
+    "train_loss": 0.19194627615671628,
+    "val_macro_f1": 0.3219625700788482
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.04251151073944749,
+    "val_macro_f1": 0.7332270532282392
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.024435882060923154,
+    "val_macro_f1": 0.7507596864208899
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.015893277176521246,
+    "val_macro_f1": 0.7791380131966947
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.011034147358348734,
+    "val_macro_f1": 0.7899012191732618
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.008569199662531774,
+    "val_macro_f1": 0.7869918778430123
+   }
+  ],
+  "Legal-BERT base (weighted)|1": [
+   {
+    "epoch": 1,
+    "train_loss": 0.39215777700260884,
+    "val_macro_f1": 0.5536059786464186
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.16113375658653892,
+    "val_macro_f1": 0.7145444371748226
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.09482962596956963,
+    "val_macro_f1": 0.7138592240866357
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.0630866584914462,
+    "val_macro_f1": 0.7492734108761019
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.045081400482059386,
+    "val_macro_f1": 0.7507203430176119
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.035957362506850866,
+    "val_macro_f1": 0.7609575431421007
+   }
+  ],
+  "Legal-BERT base (weighted)|2": [
+   {
+    "epoch": 1,
+    "train_loss": 0.3487762563748856,
+    "val_macro_f1": 0.6929955699593576
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.10656244458490713,
+    "val_macro_f1": 0.7551239621640855
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.06324235127560493,
+    "val_macro_f1": 0.8018937521148148
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.04170481201578901,
+    "val_macro_f1": 0.7878572102888923
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.027930371394660862,
+    "val_macro_f1": 0.8001313673306185
+   }
+  ],
+  "Legal-BERT base (weighted)|3": [
+   {
+    "epoch": 1,
+    "train_loss": 0.3411677292941106,
+    "val_macro_f1": 0.6917411800219216
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.11008636629198155,
+    "val_macro_f1": 0.7619487761148602
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.06376177410062166,
+    "val_macro_f1": 0.7350305806389086
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.039423556242008946,
+    "val_macro_f1": 0.7544962672781939
+   }
+  ],
+  "Legal-BERT base (LoRA)|1": [
+   {
+    "epoch": 1,
+    "train_loss": 0.1510504599865203,
+    "val_macro_f1": 0.17832935190648372
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.05106406197398686,
+    "val_macro_f1": 0.574444949787055
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.034417022248417826,
+    "val_macro_f1": 0.6800280384164048
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.027153621672658047,
+    "val_macro_f1": 0.7118275200345435
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.02307654354678241,
+    "val_macro_f1": 0.7302350427350428
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.01948265406650335,
+    "val_macro_f1": 0.729163687419025
+   }
+  ],
+  "Legal-BERT base (LoRA)|2": [
+   {
+    "epoch": 1,
+    "train_loss": 0.1434752736348293,
+    "val_macro_f1": 0.10891316774503548
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.06201555573709869,
+    "val_macro_f1": 0.3069553785589749
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.04510585520203855,
+    "val_macro_f1": 0.5406032590399441
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.032953496703425844,
+    "val_macro_f1": 0.641177398989899
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.026332549329219936,
+    "val_macro_f1": 0.6749848254914181
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.022991916071556272,
+    "val_macro_f1": 0.7032383961899137
+   }
+  ],
+  "Legal-BERT base (LoRA)|3": [
+   {
+    "epoch": 1,
+    "train_loss": 0.14689923085896783,
+    "val_macro_f1": 0.06769953480479796
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.06186523067770321,
+    "val_macro_f1": 0.191496939755055
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.04497936243094461,
+    "val_macro_f1": 0.6157651483524782
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.03161953479681444,
+    "val_macro_f1": 0.6927643934980251
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.025904023096589856,
+    "val_macro_f1": 0.7072486903238414
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.022601121663105152,
+    "val_macro_f1": 0.7341609575556657
+   }
+  ],
+  "Legal-BERT small (full)|1": [
+   {
+    "epoch": 1,
+    "train_loss": 0.1855790434469808,
+    "val_macro_f1": 0.3065944759306569
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.05054064363111995,
+    "val_macro_f1": 0.713807641622783
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.030145908019510826,
+    "val_macro_f1": 0.7096909729802818
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.019711414816374808,
+    "val_macro_f1": 0.7698156502465875
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.01373228963835951,
+    "val_macro_f1": 0.7777670255563418
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.011365289480904537,
+    "val_macro_f1": 0.7766279013219524
+   }
+  ],
+  "Legal-BERT small (full)|2": [
+   {
+    "epoch": 1,
+    "train_loss": 0.19888366139736136,
+    "val_macro_f1": 0.337861609586795
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.04826096003078398,
+    "val_macro_f1": 0.6847647371257304
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.028236230123368216,
+    "val_macro_f1": 0.7891317082597625
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.019009591728944137,
+    "val_macro_f1": 0.7689999287634861
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.013473315917445357,
+    "val_macro_f1": 0.795931419747145
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.0105300536439781,
+    "val_macro_f1": 0.7945764462608835
+   }
+  ],
+  "Legal-BERT small (full)|3": [
+   {
+    "epoch": 1,
+    "train_loss": 0.17235967933571752,
+    "val_macro_f1": 0.24396252366120758
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.04870237796325129,
+    "val_macro_f1": 0.760368359328794
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.02811357709498419,
+    "val_macro_f1": 0.7518107270256258
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.018709027268950736,
+    "val_macro_f1": 0.7625897959900254
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.013508238606262586,
+    "val_macro_f1": 0.7708760699012993
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.011023999524243563,
+    "val_macro_f1": 0.7826061256173422
+   }
+  ],
+  "Legal-BERT small (weighted)|1": [
+   {
+    "epoch": 1,
+    "train_loss": 0.35320914500107653,
+    "val_macro_f1": 0.6604302063744303
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.121641938133176,
+    "val_macro_f1": 0.7481043103347685
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.06976840691102636,
+    "val_macro_f1": 0.7532209801889891
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.04627165449460204,
+    "val_macro_f1": 0.7775971236195628
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.030450805881722814,
+    "val_macro_f1": 0.7527924866665223
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.02324536380982511,
+    "val_macro_f1": 0.7605081641377491
+   }
+  ],
+  "Legal-BERT small (weighted)|2": [
+   {
+    "epoch": 1,
+    "train_loss": 0.3545404873852957,
+    "val_macro_f1": 0.6620378499983943
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.12295838983223445,
+    "val_macro_f1": 0.7683181075701522
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.07332381659397327,
+    "val_macro_f1": 0.7656472907126881
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.049160894330838596,
+    "val_macro_f1": 0.7535248619008745
+   }
+  ],
+  "Legal-BERT small (weighted)|3": [
+   {
+    "epoch": 1,
+    "train_loss": 0.32935423136424985,
+    "val_macro_f1": 0.6412746358143941
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.12215679193001693,
+    "val_macro_f1": 0.7721082820413178
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.07055124388254017,
+    "val_macro_f1": 0.7544627714765724
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.04487927164478669,
+    "val_macro_f1": 0.7584864743478189
+   }
+  ]
+ },
+ "best": "Legal-BERT base (full)",
+ "best_seed": 3,
+ "per_class_best": {
+  "Limitation of liability": {
+   "precision": 0.778,
+   "recall": 0.737,
+   "f1": 0.757,
+   "support": 38
+  },
+  "Unilateral termination": {
+   "precision": 0.818,
+   "recall": 0.711,
+   "f1": 0.761,
+   "support": 38
+  },
+  "Unilateral change": {
+   "precision": 0.788,
+   "recall": 0.684,
+   "f1": 0.732,
+   "support": 38
+  },
+  "Content removal": {
+   "precision": 0.667,
+   "recall": 0.923,
+   "f1": 0.774,
+   "support": 13
+  },
+  "Contract by using": {
+   "precision": 1.0,
+   "recall": 0.652,
+   "f1": 0.789,
+   "support": 23
+  },
+  "Choice of law": {
+   "precision": 1.0,
+   "recall": 0.923,
+   "f1": 0.96,
+   "support": 13
+  },
+  "Jurisdiction": {
+   "precision": 0.938,
+   "recall": 0.938,
+   "f1": 0.938,
+   "support": 16
+  },
+  "Arbitration": {
+   "precision": 0.6,
+   "recall": 0.857,
+   "f1": 0.706,
+   "support": 7
+  }
+ },
+ "f_cls": {
+  "TF-IDF + SVM": [
+   0.719,
+   0.667,
+   0.667,
+   0.69,
+   0.818,
+   0.8,
+   0.848,
+   0.8
+  ],
+  "Frozen Legal-BERT": [
+   0.607,
+   0.638,
+   0.606,
+   0.545,
+   0.78,
+   0.889,
+   0.848,
+   0.667
+  ],
+  "Legal-BERT base (full)": [
+   0.7586666666666667,
+   0.7560000000000001,
+   0.7159999999999999,
+   0.7446666666666667,
+   0.7560000000000001,
+   0.96,
+   0.9363333333333334,
+   0.706
+  ]
+ },
+ "labels": [
+  "Limitation of liability",
+  "Unilateral termination",
+  "Unilateral change",
+  "Content removal",
+  "Contract by using",
+  "Choice of law",
+  "Jurisdiction",
+  "Arbitration"
+ ],
+ "bootstrap": {
+  "Legal-BERT base (full) - TF-IDF + SVM": {
+   "diff": 0.04153139168206274,
+   "lo": -0.01098069215022317,
+   "hi": 0.09390714335073526
+  },
+  "Legal-BERT base (full) - Frozen Legal-BERT": {
+   "diff": 0.09551003470818435,
+   "lo": 0.040507879853842334,
+   "hi": 0.15965126149204778
+  }
+ },
+ "errors": {
+  "missed": [
+   {
+    "text": "if we believe , in our sole discretion , that any member of academia.edu or academia premium or other academia.edu paid services is in breach of our terms , or act outside of the letter or spirit of our terms , we reserve the right to add limitations to your access to www.academia.edu , up to and including terminating all access to www.academia.edu . \n",
+    "true": [
+     "Unilateral termination",
+     "Unilateral change"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "academia.edu reserves the right , at any time and without prior notice , to remove or disable access to any collective content , including , but not limited to , collective content that academia.edu , at its sole discretion , considers to be in violation of these terms or otherwise harmful to the site or services . \n",
+    "true": [
+     "Unilateral termination",
+     "Content removal"
+    ],
+    "pred": [
+     "Content removal"
+    ]
+   },
+   {
+    "text": "the licenses granted by amazon terminate if you do not comply with these conditions of use or any service terms . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": []
+   },
+   {
+    "text": "by using any amazon service , you agree that the federal arbitration act , applicable federal law , and the laws of the state of washington , without regard to principles of conflict of laws , will govern these conditions of use and any dispute of any sort that might arise between you and amazon . \n",
+    "true": [
+     "Contract by using",
+     "Choice of law"
+    ],
+    "pred": [
+     "Choice of law"
+    ]
+   },
+   {
+    "text": "we reserve the right to revoke the free trial and put your account on hold in the event that we determine that you are not eligible . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we encourage you to give the privacy policy a careful look because , by using our services , you agree that your information may be collected and processed by snap group limited in the uk and snap inc. in the u.s. , as well as their affiliates , and transferred outside of the country in which you reside , including to countries that may not have the same data-protection laws as your country . \n",
+    "true": [
+     "Contract by using"
+    ],
+    "pred": []
+   },
+   {
+    "text": "your content in memories might become unavailable for any number of reasons , including things like an operational glitch or a decision on our end to terminate your account . \n",
+    "true": [
+     "Unilateral termination",
+     "Content removal"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we may take any of these actions at any time , and when we do , we will try to notify you beforehand , but this wo n't always be possible . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "by using the services you agree to be bound by these terms . \n",
+    "true": [
+     "Contract by using"
+    ],
+    "pred": []
+   },
+   {
+    "text": "you understand that through your use of the services you consent to the collection and use ( as set forth in the privacy policy ) of this information , including the transfer of this information to the united states , ireland , and/or other countries for storage , processing and use by twitter and its affiliates . \n",
+    "true": [
+     "Contract by using"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we also retain the right to create limits on use and storage at our sole discretion at any time . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . \n",
+    "true": [
+     "Limitation of liability",
+     "Content removal"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "we also retain the right to create limits on use and storage at our sole discretion at any time . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . \n",
+    "true": [
+     "Limitation of liability",
+     "Content removal"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "the changes will not be retroactive , and the most current version of the terms , which will always be at twitter.com/tos , will govern our relationship with you . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we will try to notify you of material revisions , for example via a service notification or an email to the email associated with your account . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we may change , suspend or end any service , or change and modify prices prospectively in our discretion . \n",
+    "true": [
+     "Unilateral termination",
+     "Unilateral change"
+    ],
+    "pred": [
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "you agree that we are not responsible for others ' ( including other members ' ) content or information . \n",
+    "true": [
+     "Limitation of liability"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we can not always prevent this misuse of our services , and you agree that we are not responsible for any such misuse . \n",
+    "true": [
+     "Limitation of liability"
+    ],
+    "pred": []
+   },
+   {
+    "text": "except to the limited extent it may be required by applicable law , linkedin is not responsible for these other sites and apps -- use these at your own risk . \n",
+    "true": [
+     "Limitation of liability"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we have the right to limit how you connect and interact on our services . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "linkedin reserves the right to limit your use of the services , including the number of your connections and your ability to contact other members . \n",
+    "true": [
+     "Unilateral change"
+    ],
+    "pred": []
+   },
+   {
+    "text": "linkedin reserves the right to restrict , suspend , or terminate your account if linkedin believes that you may be in breach of this contract or law or are misusing the services ( e.g. violating any do and do n'ts ) . \n",
+    "true": [
+     "Unilateral termination",
+     "Unilateral change"
+    ],
+    "pred": [
+     "Unilateral termination"
+    ]
+   },
+   {
+    "text": "to the extent allowed under law , linkedin and its affiliates ( and those that linkedin works with to provide the services ) ( a ) disclaim all implied warranties and representations ( e.g. warranties of merchantability , fitness for a particular purpose , accuracy of data , and noninfringement ) ; ( b ) do not guarantee that the services will function without interruption or errors , and ( c ) provide the service ( including content and information ) on an `` as is '' and `` as available '' basis . \n",
+    "true": [
+     "Limitation of liability"
+    ],
+    "pred": []
+   },
+   {
+    "text": "we can each end this contract anytime we want . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": []
+   }
+  ],
+  "false": [
+   {
+    "text": "we reserve the right to modify or terminate free trials at any time , without notice and in our sole discretion . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "if we believe , in our sole discretion , that any member of academia.edu or academia premium or other academia.edu paid services is in breach of our terms , or act outside of the letter or spirit of our terms , we reserve the right to add limitations to your access to www.academia.edu , up to and including terminating all access to www.academia.edu . \n",
+    "true": [
+     "Unilateral termination",
+     "Unilateral change"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "you acknowledge and agree that academia.edu is not responsible or liable for : ( i ) the availability or accuracy of such websites or resources ; or ( ii ) the content , products , or services on or available from such websites or resources . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "academia.edu reserves the right to revoke your access to and use of the site , services and collective content at any time , with or without cause . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "the content that may be available to watch will vary by geographic location and will change from time to time . \n",
+    "true": [],
+    "pred": [
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "we can terminate your account or place your account on hold in order to protect you , netflix or our partners from identity theft or other fraudulent activity . \n",
+    "true": [],
+    "pred": [
+     "Unilateral termination"
+    ]
+   },
+   {
+    "text": "although snap group limited reserves the right to review all content that appears on the services and to remove any content that violates these terms , we do not necessarily review all of it . \n",
+    "true": [],
+    "pred": [
+     "Content removal"
+    ]
+   },
+   {
+    "text": "if you are using the services on behalf of a business ( rather than for your personal use ) , you and snap group limited agree that to the extent permitted by law , all claims and disputes between us arising out of or relating to these terms or the use of the services will be finally settled under the lcia arbitration rules , which are incorporated by reference into this clause . \n",
+    "true": [],
+    "pred": [
+     "Arbitration"
+    ]
+   },
+   {
+    "text": "any use or reliance on any content or materials posted via the services or obtained by you through the services is at your own risk . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "you understand that we may modify or adapt your content as it is distributed , syndicated , published , or broadcast by us and our partners and/or make changes to your content in order to adapt the content to different media . \n",
+    "true": [],
+    "pred": [
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . \n",
+    "true": [
+     "Limitation of liability",
+     "Content removal"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . \n",
+    "true": [
+     "Limitation of liability",
+     "Content removal"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "we can not and will not be liable for any loss or damage arising from your failure to comply with the above . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "we may change or discontinue any of our services . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": [
+     "Unilateral termination",
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "this limitation of liability is part of the basis of the bargain between you and linkedin and shall apply to all claims of liability ( e.g. warranty , tort , negligence , contract , law ) and even if linkedin or its affiliates has been told of the possibility of any such damage , and even if these remedies fail their essential purpose . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "duolingo may manage , regulate , control , modify , or eliminate virtual items at any time , with or without notice . \n",
+    "true": [
+     "Unilateral termination"
+    ],
+    "pred": [
+     "Unilateral change",
+     "Content removal"
+    ]
+   },
+   {
+    "text": "notwithstanding the above , you agree that duolingo shall still be allowed to apply for and obtain injunctive remedies ( or an equivalent type of urgent legal relief ) in any jurisdiction . \n",
+    "true": [],
+    "pred": [
+     "Jurisdiction"
+    ]
+   },
+   {
+    "text": "your failure to maintain accurate , complete , and up-to-date account information , including having an invalid or expired payment method on file , may result in your inability to access and use the services or uber 's termination of these terms with you . \n",
+    "true": [],
+    "pred": [
+     "Unilateral termination"
+    ]
+   },
+   {
+    "text": "if such dispute has not been settled within sixty ( 60 ) days after a request for mediation has been submitted under such icc mediation rules , such dispute can be referred to and shall be exclusively and finally resolved by arbitration under the rules of arbitration of the international chamber of commerce ( `` icc arbitration rules '' ) . \n",
+    "true": [],
+    "pred": [
+     "Arbitration"
+    ]
+   },
+   {
+    "text": "we will not be liable for any loss or damage arising from your failure to provide us with accurate information or to keep your basic subscriber information secure . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "we will not have any liability to you ( or anyone you share your basic subscriber information with ) as a result of your or their actions under those circumstances . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   },
+   {
+    "text": "finally , you understand and agree that evernote , in performing the required technical steps to provide the service to our users , may make such changes to your content as are necessary to conform and adapt that content to the technical requirements of connecting networks , devices , services or media . \n",
+    "true": [],
+    "pred": [
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "right to modify the service . \n",
+    "true": [],
+    "pred": [
+     "Unilateral change"
+    ]
+   },
+   {
+    "text": "reasons for evernote suspending or closing your account may include , without limitation : ( i ) breach or violation of these terms ( including the user guidelines ) or any separate agreement , ( ii ) an extended period of inactivity ( determined in evernote 's sole discretion ) , ( iii ) your nonpayment of any fees or other sums due evernote or any other party related to your use of the service , ( iv ) the discontinuance or material modification of the service ( or any part thereof ) or ( v ) unexpected technical or security issues or problems or extensive unsupported use . \n",
+    "true": [],
+    "pred": [
+     "Unilateral termination"
+    ]
+   },
+   {
+    "text": "accordingly , only those liability and other limitations which are lawful in your jurisdiction ( if any ) will apply to you and our liability is limited to the maximum extent permitted by law . \n",
+    "true": [],
+    "pred": [
+     "Limitation of liability"
+    ]
+   }
+  ]
+ },
+ "n_errors": {
+  "missed": 42,
+  "false": 31
+ },
+ "export": {
+  "system": "Legal-BERT small (full)",
+  "seed": 2,
+  "fp32_mb": 140.435492,
+  "int8_mb": 35.448713,
+  "original_macro_f1": 0.7580719989269853,
+  "ms_per_sentence_cpu": 44.25126406889787,
+  "macro_f1": 0.7580749746310809,
+  "micro_f1": 0.7392550143266475,
+  "binary_f1": 0.8157099697885196,
+  "macro_ap": 0.8407165549301078,
+  "lexglue_macro": 0.7826045868459263,
+  "lexglue_micro": 0.9529702970297029,
+  "per_class": {
+   "Limitation of liability": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6842105263157895,
+    "f1": 0.6753246753246753,
+    "support": 38
+   },
+   "Unilateral termination": {
+    "precision": 0.7435897435897436,
+    "recall": 0.7631578947368421,
+    "f1": 0.7532467532467533,
+    "support": 38
+   },
+   "Unilateral change": {
+    "precision": 0.8461538461538461,
+    "recall": 0.5789473684210527,
+    "f1": 0.6875,
+    "support": 38
+   },
+   "Content removal": {
+    "precision": 0.7,
+    "recall": 0.5384615384615384,
+    "f1": 0.6086956521739131,
+    "support": 13
+   },
+   "Contract by using": {
+    "precision": 1.0,
+    "recall": 0.4782608695652174,
+    "f1": 0.6470588235294118,
+    "support": 23
+   },
+   "Choice of law": {
+    "precision": 0.9230769230769231,
+    "recall": 0.9230769230769231,
+    "f1": 0.9230769230769231,
+    "support": 13
+   },
+   "Jurisdiction": {
+    "precision": 0.9411764705882353,
+    "recall": 1.0,
+    "f1": 0.9696969696969697,
+    "support": 16
+   },
+   "Arbitration": {
+    "precision": 0.75,
+    "recall": 0.8571428571428571,
+    "f1": 0.8,
+    "support": 7
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "32-bit": {
+  "size_mb": 140.435492,
+  "val_macro_f1": 0.795931419747145,
+  "macro_f1": 0.7580719989269853,
+  "micro_f1": 0.7441860465116279,
+  "binary_f1": 0.8220858895705522,
+  "macro_ap": 0.8416328184139363,
+  "lexglue_macro": 0.7827214321025342,
+  "lexglue_micro": 0.9548267326732673,
+  "max_shift_from_batching": 0.0,
+  "max_diff_from_32bit": 0.0,
+  "thresholds": [
+   0.55,
+   0.7,
+   0.85,
+   0.5,
+   0.8,
+   0.1,
+   0.15,
+   0.55
+  ],
+  "per_class": {
+   "Limitation of liability": {
+    "precision": 0.6842105263157895,
+    "recall": 0.6842105263157895,
+    "f1": 0.6842105263157895,
+    "support": 38
+   },
+   "Unilateral termination": {
+    "precision": 0.7631578947368421,
+    "recall": 0.7631578947368421,
+    "f1": 0.7631578947368421,
+    "support": 38
+   },
+   "Unilateral change": {
+    "precision": 0.9166666666666666,
+    "recall": 0.5789473684210527,
+    "f1": 0.7096774193548387,
+    "support": 38
+   },
+   "Content removal": {
+    "precision": 0.7,
+    "recall": 0.5384615384615384,
+    "f1": 0.6086956521739131,
+    "support": 13
+   },
+   "Contract by using": {
+    "precision": 1.0,
+    "recall": 0.43478260869565216,
+    "f1": 0.6060606060606061,
+    "support": 23
+   },
+   "Choice of law": {
+    "precision": 0.9230769230769231,
+    "recall": 0.9230769230769231,
+    "f1": 0.9230769230769231,
+    "support": 13
+   },
+   "Jurisdiction": {
+    "precision": 0.9411764705882353,
+    "recall": 1.0,
+    "f1": 0.9696969696969697,
+    "support": 16
+   },
+   "Arbitration": {
+    "precision": 0.75,
+    "recall": 0.8571428571428571,
+    "f1": 0.8,
+    "support": 7
+   }
+  }
+ },
+ "8-bit, first export": {
+  "size_mb": 35.448713,
+  "val_macro_f1": 0.7913212233235829,
+  "macro_f1": 0.7499443856423261,
+  "micro_f1": 0.735632183908046,
+  "binary_f1": 0.8145896656534954,
+  "macro_ap": 0.842342761453045,
+  "lexglue_macro": 0.7753790264057341,
+  "lexglue_micro": 0.9526755335601609,
+  "max_shift_from_batching": 0.1786741018295288,
+  "max_diff_from_32bit": 0.21834072470664978,
+  "thresholds": [
+   0.6,
+   0.7,
+   0.85,
+   0.55,
+   0.8,
+   0.1,
+   0.2,
+   0.55
+  ],
+  "per_class": {
+   "Limitation of liability": {
+    "precision": 0.6842105263157895,
+    "recall": 0.6842105263157895,
+    "f1": 0.6842105263157895,
+    "support": 38
+   },
+   "Unilateral termination": {
+    "precision": 0.725,
+    "recall": 0.7631578947368421,
+    "f1": 0.7435897435897436,
+    "support": 38
+   },
+   "Unilateral change": {
+    "precision": 0.88,
+    "recall": 0.5789473684210527,
+    "f1": 0.6984126984126984,
+    "support": 38
+   },
+   "Content removal": {
+    "precision": 0.7,
+    "recall": 0.5384615384615384,
+    "f1": 0.6086956521739131,
+    "support": 13
+   },
+   "Contract by using": {
+    "precision": 1.0,
+    "recall": 0.43478260869565216,
+    "f1": 0.6060606060606061,
+    "support": 23
+   },
+   "Choice of law": {
+    "precision": 0.8571428571428571,
+    "recall": 0.9230769230769231,
+    "f1": 0.8888888888888888,
+    "support": 13
+   },
+   "Jurisdiction": {
+    "precision": 0.9411764705882353,
+    "recall": 1.0,
+    "f1": 0.9696969696969697,
+    "support": 16
+   },
+   "Arbitration": {
+    "precision": 0.75,
+    "recall": 0.8571428571428571,
+    "f1": 0.8,
+    "support": 7
+   }
+  }
+ },
+ "8-bit, corrected": {
+  "size_mb": 35.448713,
+  "val_macro_f1": 0.7894891220612918,
+  "macro_f1": 0.7647327837534912,
+  "micro_f1": 0.7383720930232558,
+  "binary_f1": 0.8195718654434251,
+  "macro_ap": 0.8452583080402243,
+  "lexglue_macro": 0.788602870090853,
+  "lexglue_micro": 0.953884246363355,
+  "max_shift_from_batching": 0.15028885006904602,
+  "max_diff_from_32bit": 0.19965720176696777,
+  "thresholds": [
+   0.55,
+   0.65,
+   0.85,
+   0.4,
+   0.8,
+   0.25,
+   0.15,
+   0.6
+  ],
+  "per_class": {
+   "Limitation of liability": {
+    "precision": 0.6842105263157895,
+    "recall": 0.6842105263157895,
+    "f1": 0.6842105263157895,
+    "support": 38
+   },
+   "Unilateral termination": {
+    "precision": 0.7368421052631579,
+    "recall": 0.7368421052631579,
+    "f1": 0.7368421052631579,
+    "support": 38
+   },
+   "Unilateral change": {
+    "precision": 0.9130434782608695,
+    "recall": 0.5526315789473685,
+    "f1": 0.6885245901639344,
+    "support": 38
+   },
+   "Content removal": {
+    "precision": 0.6153846153846154,
+    "recall": 0.6153846153846154,
+    "f1": 0.6153846153846154,
+    "support": 13
+   },
+   "Contract by using": {
+    "precision": 1.0,
+    "recall": 0.43478260869565216,
+    "f1": 0.6060606060606061,
+    "support": 23
+   },
+   "Choice of law": {
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "f1": 0.96,
+    "support": 13
+   },
+   "Jurisdiction": {
+    "precision": 0.9411764705882353,
+    "recall": 1.0,
+    "f1": 0.9696969696969697,
+    "support": 16
+   },
+   "Arbitration": {
+    "precision": 0.8571428571428571,
+    "recall": 0.8571428571428571,
+    "f1": 0.8571428571428571,
+    "support": 7
+   }
+  },
+  "ms_per_sentence_cpu": 16.93378448486328
+ }
+}

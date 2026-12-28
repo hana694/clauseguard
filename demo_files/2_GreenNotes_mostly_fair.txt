@@ -1,0 +1,13 @@
+GreenNotes Terms of Service (fictional contract for testing)
+GreenNotes is a simple application for writing and organising notes.
+You keep full ownership of everything you write.
+The free plan includes one hundred notes and two gigabytes of storage.
+The paid plan costs three euros per month and includes unlimited notes.
+You can cancel your plan at any time from the settings page.
+If you cancel within fourteen days, we refund the full price.
+We send you an email thirty days before any price increase.
+We store your notes on servers in the European Union.
+You can download all your notes as a text file whenever you like.
+If our mistake causes you a loss, we will compensate you as the law requires.
+You can bring a complaint before the courts of the country where you live.
+Our support team replies within two working days.

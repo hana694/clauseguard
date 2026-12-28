@@ -1,0 +1,25 @@
+{
+ "labels": [
+  "Limitation of liability",
+  "Unilateral termination",
+  "Unilateral change",
+  "Content removal",
+  "Contract by using",
+  "Choice of law",
+  "Jurisdiction",
+  "Arbitration"
+ ],
+ "thresholds": [
+  0.55,
+  0.65,
+  0.85,
+  0.4,
+  0.8,
+  0.25,
+  0.15,
+  0.6
+ ],
+ "max_len": 128,
+ "source": "Legal-BERT small (full)",
+ "seed": 2
+}
