@@ -4,7 +4,8 @@ All four contracts are fictional. The results below come from the model used in 
 HOW TO TEST
 1. Open the app and wait for it to load.
 2. Upload one of the contracts, or paste its text.
-3. Click "Analyse".
+3. Click "Check this contract".
+The four contracts are also available as sample buttons at the top of the app.
 
 FILE 1: StreamBox, many unfair clauses
 Expected: 8 of 15 sentences flagged, one for each of the 8 types.
